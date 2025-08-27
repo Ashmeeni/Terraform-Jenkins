@@ -1,0 +1,17 @@
+Jenkins we need to install Plugins
+
+JDK - Eclipse Temurin installer
+Maven - Maven Integration, Pipeline Maven integration & Config file provider
+SonarQube - SonarQube Scanner - Tool{analysis and report generation} This report will be stored in sonarQube server
+Docker - Docker & Docker pipeline
+Kubernetes - Kubernetes, K8's CLI, K8's credentials, K8's Client API
+
+Now we will configure the plugins.
+
+Manage Jenkins --> Tools
+Add JDK --> Name - jdk17 --> Install automatically, Version - jdk-17.0.9+9
+SonarQube
+Maven
+Docker
+
+For nexus step in pom.xml file we need to add url for maven-release and maven-snapshots
